@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Professional web developer portfolio powered dynamically by verified profile data." />
+  <meta name="theme-color" content="#f8fafc" id="theme-color-meta" />
+  <title>Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%234f46e5'/%3E%3Cstop offset='100%25' stop-color='%230891b2'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23ffffff'/%3E%3Crect x='4' y='4' width='56' height='56' rx='13' fill='none' stroke='url(%23g)' stroke-width='4'/%3E%3Cpath d='M21 22h22L21 42h22' fill='none' stroke='url(%23g)' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Subtle Animated Tech Background -->
+  <div class="animated-bg" aria-hidden="true">
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+    <div class="bg-orb bg-orb-3"></div>
+    <div class="bg-grid"></div>
+
+    <!-- Floating Icons: Web Development, Programming, and AI -->
+    <div class="float-icon fi-1">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="16 18 22 12 16 6" />
+        <polyline points="8 6 2 12 8 18" />
+      </svg>
+    </div>
+    <div class="float-icon fi-2">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z" />
+      </svg>
+    </div>
+    <div class="float-icon fi-3">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <ellipse cx="12" cy="5" rx="9" ry="3" />
+        <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+        <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3" />
+      </svg>
+    </div>
+    <div class="float-icon fi-4">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="4 17 10 11 4 5" />
+        <line x1="12" y1="19" x2="20" y2="19" />
+      </svg>
+    </div>
+    <div class="float-icon fi-5">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="2" />
+        <ellipse cx="12" cy="12" rx="10" ry="4" />
+        <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)" />
+        <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)" />
+      </svg>
+    </div>
+    <div class="float-icon fi-6">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="4" y="4" width="16" height="16" rx="2" />
+        <rect x="9" y="9" width="6" height="6" />
+        <line x1="9" y1="1" x2="9" y2="4" />
+        <line x1="15" y1="1" x2="15" y2="4" />
+        <line x1="9" y1="20" x2="9" y2="23" />
+        <line x1="15" y1="20" x2="15" y2="23" />
+        <line x1="20" y1="9" x2="23" y2="9" />
+        <line x1="20" y1="14" x2="23" y2="14" />
+        <line x1="1" y1="9" x2="4" y2="9" />
+        <line x1="1" y1="14" x2="4" y2="14" />
+      </svg>
+    </div>
+    <div class="float-icon fi-7">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="6" y1="3" x2="6" y2="15" />
+        <circle cx="18" cy="6" r="3" />
+        <circle cx="6" cy="18" r="3" />
+        <path d="M18 9a9 9 0 0 1-9 9" />
+      </svg>
+    </div>
+    <div class="float-icon fi-8">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5a2 2 0 0 0 2 2h1" />
+        <path d="M16 21h1a2 2 0 0 0 2-2v-5a2 2 0 0 1 2-2 2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1" />
+      </svg>
+    </div>
+  </div>
+
+  <!-- Site Header / Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a class="brand" href="#hero" aria-label="Go to top">
+        <span class="brand-mark" id="brand-initials" aria-hidden="true">PF</span>
+        <span class="brand-text" id="brand-name">Portfolio</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#experience">Experience</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#services">Services</a>
+        <a class="nav-link" href="#faq">FAQ</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          class="theme-toggle"
+          id="theme-toggle"
+          type="button"
+          aria-label="Switch to Dark Mode"
+          aria-pressed="false"
+          title="Toggle Light / Dark Mode"
+        >
+          <svg class="icon icon-sm theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg class="icon icon-sm theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+          <span class="theme-toggle-text" id="theme-toggle-label">Dark</span>
+        </button>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Open navigation menu"
+        >
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="nav-mobile" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <div class="container nav-mobile-inner">
+        <a class="mobile-nav-link" href="#about">About</a>
+        <a class="mobile-nav-link" href="#skills">Skills</a>
+        <a class="mobile-nav-link" href="#experience">Experience</a>
+        <a class="mobile-nav-link" href="#projects">Projects</a>
+        <a class="mobile-nav-link" href="#services">Services</a>
+        <a class="mobile-nav-link" href="#faq">FAQ</a>
+        <a class="mobile-nav-link" href="#contact">Contact</a>
+        <a class="mobile-nav-link" href="#feedback">Feedback</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Data Error Banner (shown only if profile.json fails to load) -->
+  <div class="data-error-banner" id="data-error" role="alert" hidden>
+    <div class="container data-error-inner">
+      <p id="data-error-message">
+        Unable to load <code>data/profile.json</code>. Please serve this site over a local HTTP server (for example, Live Server or <code>python -m http.server</code>).
+      </p>
+      <button class="btn btn-sm btn-outline" id="retry-load-btn" type="button">Retry</button>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- 1. Hero Section -->
+    <section class="hero section" id="hero" aria-labelledby="hero-title">
+      <div class="container hero-layout">
+        <div class="hero-content reveal">
+          <div class="hero-badges">
+            <span class="pill pill-accent" id="hero-status-pill">
+              <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+              <span id="hero-status-text">Portfolio</span>
+            </span>
+            <span class="pill pill-muted" id="hero-location-pill">
+              <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span id="hero-location-text">Loading location...</span>
+            </span>
+          </div>
+
+          <h1 class="hero-title" id="hero-title">Loading profile...</h1>
+          <div class="hero-roles" id="hero-roles" aria-label="Roles"></div>
+          <p class="hero-lead" id="hero-lead"></p>
+
+          <div class="hero-cta">
+            <button class="btn btn-primary" id="download-cv-btn" type="button">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              Download CV
+            </button>
+            <a class="btn btn-outline" href="#projects">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" />
+              </svg>
+              View Projects
+              <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="M12 5l7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+          <p class="hero-cv-status" id="cv-status" role="status" aria-live="polite" hidden></p>
+        </div>
+
+        <aside class="hero-card reveal" aria-label="Profile snapshot">
+          <div class="terminal-card">
+            <div class="terminal-header">
+              <div class="terminal-dots" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <span class="terminal-title">profile.overview</span>
+              <span class="terminal-live">
+                <span class="status-dot" aria-hidden="true"></span>
+                Active
+              </span>
+            </div>
+            <div class="terminal-body" id="hero-snapshot"></div>
+            <div class="terminal-footer">
+              <div class="terminal-links">
+                <a class="terminal-link-btn" href="#contact">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                    <polyline points="22,6 12,13 2,6" />
+                  </svg>
+                  Get in Touch
+                </a>
+                <a class="terminal-link-btn" href="#skills">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="16 18 22 12 16 6" />
+                    <polyline points="8 6 2 12 8 18" />
+                  </svg>
+                  Tech Stack
+                </a>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <a class="scroll-cue" href="#about" aria-label="Scroll to About section">
+        <span>Scroll to explore</span>
+        <span class="scroll-cue-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- 2. About Me Section -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">
+            <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+              <circle cx="12" cy="7" r="4" />
+            </svg>
+            About Me
+          </span>
+          <h2 class="section-title" id="about-title">Who I Am &amp; What Drives Me</h2>
+          <p class="section-subtitle">
+            Academic foundation, hands-on development focus, and strengths sourced directly from <code>data/profile.json</code>.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-main card reveal">
+            <p class="about-summary" id="about-summary"></p>
+
+            <div class="about-groups">
+              <div class="about-group">
+                <h3 class="mini-heading">
+                  <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                  </svg>
+                  Core Strengths
+                </h3>
+                <ul class="tag-list" id="strengths-list"></ul>
+              </div>
+              <div class="about-group">
+                <h3 class="mini-heading">
+                  <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z" />
+                  </svg>
+                  Areas of Interest
+                </h3>
+                <ul class="tag-list" id="interests-list"></ul>
+              </div>
+              <div class="about-group about-group-wide" id="hobbies-group">
+                <h3 class="mini-heading">
+                  <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                  </svg>
+                  Hobbies
+                </h3>
+                <ul class="tag-list" id="hobbies-list"></ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-facts reveal" id="about-facts" aria-label="Quick profile facts"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Skills Section -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">
+            <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="16 18 22 12 16 6" />
+              <polyline points="8 6 2 12 8 18" />
+            </svg>
+            Technical Skills
+          </span>
+          <h2 class="section-title" id="skills-title">Tools &amp; Technologies</h2>
+          <p class="section-subtitle">
+            Explore frontend, backend, database, and tooling technologies listed in my profile.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" id="skill-filters" role="tablist" aria-label="Filter skills by category"></div>
+        <div class="skills-grid" id="skills-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- 4. Professional Experience Section (Education & Training + optional future experience) -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" id="experience-eyebrow">
+            <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+              <path d="M6 12v5c3 3 9 3 12 0v-5" />
+            </svg>
+            <span id="experience-eyebrow-text">Education &amp; Training</span>
+          </span>
+          <h2 class="section-title" id="experience-title">Professional Experience &amp; Journey</h2>
+          <p class="section-subtitle" id="experience-subtitle"></p>
+        </div>
+
+        <div class="filter-bar reveal" id="experience-filters" role="tablist" aria-label="Filter journey items"></div>
+        <div class="timeline" id="experience-timeline" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- 5. Projects Section -->
+    <section class="section section-alt" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">
+            <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" />
+            </svg>
+            Projects
+          </span>
+          <h2 class="section-title" id="projects-title">Featured Work</h2>
+          <p class="section-subtitle">
+            Practical full-stack development work documented with full transparency on project scope and status.
+          </p>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- 6. Services / Focus Areas Section -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" id="services-eyebrow">
+            <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="12 2 2 7 12 12 22 7 12 2" />
+              <polyline points="2 17 12 22 22 17" />
+              <polyline points="2 12 12 17 22 12" />
+            </svg>
+            <span id="services-eyebrow-text">Capabilities</span>
+          </span>
+          <h2 class="section-title" id="services-title">Services &amp; Focus Areas</h2>
+          <p class="section-subtitle" id="services-subtitle"></p>
+        </div>
+
+        <div class="services-grid" id="services-grid"></div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ Section -->
+    <section class="section section-alt" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">
+            <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
+              <line x1="12" y1="17" x2="12.01" y2="17" />
+            </svg>
+            FAQ
+          </span>
+          <h2 class="section-title" id="faq-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">
+            Quick answers covering background, skills, project scope, and opportunities — all grounded in verified profile data.
+          </p>
+        </div>
+
+        <div class="faq-list reveal" id="faq-list"></div>
+      </div>
+    </section>
+
+    <!-- 8. Contact Section -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">
+            <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+            Contact
+          </span>
+          <h2 class="section-title" id="contact-title">Let's Connect</h2>
+          <p class="section-subtitle">
+            Interested in discussing a web development internship or collaborating on a project?
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info card reveal" id="contact-info"></div>
+
+          <form class="contact-form card reveal" id="contact-form" novalidate>
+            <div class="form-header">
+              <h3 class="card-title">Send a Message</h3>
+              <p class="form-note" id="contact-form-note">
+                Demo mode: messages are validated locally because no email endpoint is configured yet.
+              </p>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="contact-name">Your Name</label>
+                <input id="contact-name" name="name" type="text" placeholder="Enter your name" autocomplete="name" required />
+                <span class="field-error" id="error-name" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="contact-email">Your Email</label>
+                <input id="contact-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required />
+                <span class="field-error" id="error-email" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="contact-subject">Subject</label>
+              <input id="contact-subject" name="subject" type="text" placeholder="Internship opportunity, collaboration, question..." required />
+              <span class="field-error" id="error-subject" aria-live="polite"></span>
+            </div>
+
+            <div class="field">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+              <span class="field-error" id="error-message" aria-live="polite"></span>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Validate &amp; Draft
+              </button>
+              <button class="btn btn-accent" id="mailto-draft-btn" type="button" hidden>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 2L11 13" />
+                  <path d="M22 2l-7 20-4-9-9-4 20-7z" />
+                </svg>
+                Open in Email App
+              </button>
+              <button class="btn btn-outline" id="copy-draft-btn" type="button">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" />
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                </svg>
+                Copy Draft
+              </button>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Feedback Section -->
+    <section class="section section-alt" id="feedback" aria-labelledby="feedback-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">
+            <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+            </svg>
+            Feedback
+          </span>
+          <h2 class="section-title" id="feedback-title">Share Your Feedback</h2>
+          <p class="section-subtitle">
+            Thoughts on the design, projects, or assistant? Leave a quick rating and comment — saved locally in your browser.
+          </p>
+        </div>
+
+        <div class="feedback-grid">
+          <form class="feedback-form card reveal" id="feedback-form" novalidate>
+            <div class="field">
+              <span class="field-label-text" id="rating-label">Overall Rating</span>
+              <div class="star-rating" id="star-rating" role="radiogroup" aria-labelledby="rating-label">
+                <button class="star-btn" type="button" data-rating="1" role="radio" aria-checked="false" aria-label="1 star">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                </button>
+                <button class="star-btn" type="button" data-rating="2" role="radio" aria-checked="false" aria-label="2 stars">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                </button>
+                <button class="star-btn" type="button" data-rating="3" role="radio" aria-checked="false" aria-label="3 stars">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                </button>
+                <button class="star-btn" type="button" data-rating="4" role="radio" aria-checked="false" aria-label="4 stars">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                </button>
+                <button class="star-btn" type="button" data-rating="5" role="radio" aria-checked="false" aria-label="5 stars">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                </button>
+                <span class="rating-text" id="rating-text">Select a rating</span>
+              </div>
+              <span class="field-error" id="error-feedback-rating" aria-live="polite"></span>
+            </div>
+
+            <div class="field">
+              <span class="field-label-text">Category</span>
+              <div class="feedback-categories" id="feedback-categories" role="group" aria-label="Feedback category">
+                <button class="category-chip is-selected" type="button" data-category="General">General</button>
+                <button class="category-chip" type="button" data-category="Design">Design</button>
+                <button class="category-chip" type="button" data-category="Projects">Projects</button>
+                <button class="category-chip" type="button" data-category="AI Assistant">AI Assistant</button>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="feedback-name">Name <span class="label-optional">(optional)</span></label>
+              <input id="feedback-name" type="text" maxlength="80" placeholder="Your name or Anonymous" />
+            </div>
+
+            <div class="field">
+              <label for="feedback-comment">Your Feedback</label>
+              <textarea id="feedback-comment" rows="4" maxlength="600" placeholder="What did you like or what could be improved?" required></textarea>
+              <span class="field-error" id="error-feedback-comment" aria-live="polite"></span>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 2L11 13" />
+                  <path d="M22 2l-7 20-4-9-9-4 20-7z" />
+                </svg>
+                Submit Feedback
+              </button>
+            </div>
+
+            <div class="form-status" id="feedback-status" role="status" aria-live="polite" hidden></div>
+          </form>
+
+          <aside class="feedback-history card reveal" aria-labelledby="feedback-history-title">
+            <div class="feedback-history-header">
+              <div>
+                <h3 class="card-title" id="feedback-history-title">Saved Feedback</h3>
+                <p class="form-note">Stored locally in your browser (demo persistence).</p>
+              </div>
+              <button class="btn btn-sm btn-outline" id="clear-feedback-btn" type="button" hidden>Clear</button>
+            </div>
+            <div class="feedback-list" id="feedback-list" aria-live="polite"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-name" id="footer-name">Portfolio</span>
+        <span class="footer-meta" id="footer-meta"></span>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#services">Services</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+        <a href="#feedback">Feedback</a>
+      </nav>
+
+      <div class="footer-right">
+        <span class="footer-copy" id="footer-copy"></span>
+        <button class="btn btn-sm btn-outline" id="back-to-top" type="button" aria-label="Back to top">
+          Top
+          <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 19V5" />
+            <path d="M5 12l7-7 7 7" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-overlay" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-title" hidden>
+    <div class="modal-dialog card">
+      <div class="modal-header">
+        <div>
+          <span class="pill pill-accent" id="modal-project-type"></span>
+          <h3 class="modal-title" id="modal-project-title"></h3>
+        </div>
+        <button class="icon-btn" id="modal-close-btn" type="button" aria-label="Close project details">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6L6 18" />
+            <path d="M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modal-project-body"></div>
+      <div class="modal-footer" id="modal-project-footer"></div>
+    </div>
+  </div>
+
+  <!-- Floating Ask AI Chat Icon Button -->
+  <button
+    class="chat-fab"
+    id="chat-fab"
+    type="button"
+    aria-label="Open Ask AI Assistant"
+    aria-expanded="false"
+    aria-controls="chat-panel"
+    title="Ask AI"
+  >
+    <span class="chat-fab-pulse" aria-hidden="true"></span>
+    <svg class="icon chat-fab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+      <path d="M12 7.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2z" />
+    </svg>
+    <span class="chat-fab-tooltip" aria-hidden="true">Ask AI</span>
+  </button>
+
+  <!-- AI Chat Assistant Panel -->
+  <aside class="chat-panel" id="chat-panel" role="dialog" aria-modal="false" aria-labelledby="chat-title" hidden>
+    <div class="chat-header">
+      <div class="chat-identity">
+        <div class="chat-avatar" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z" />
+          </svg>
+        </div>
+        <div>
+          <h2 class="chat-title" id="chat-title">Ask AI Assistant</h2>
+          <p class="chat-status">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="chat-mode-label">Local Knowledge Base</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="chat-header-actions">
+        <button class="icon-btn" id="chat-clear-btn" type="button" title="Clear conversation" aria-label="Clear conversation">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 6h18" />
+            <path d="M8 6V4h8v2" />
+            <path d="M19 6l-1 14H6L5 6" />
+          </svg>
+        </button>
+        <button class="icon-btn" id="chat-close-btn" type="button" title="Close chat" aria-label="Close AI assistant">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6L6 18" />
+            <path d="M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="chat-messages" id="chat-messages" aria-live="polite"></div>
+
+    <div class="chat-prompts" id="chat-prompts" aria-label="Suggested questions"></div>
+
+    <form class="chat-form" id="chat-form" autocomplete="off">
+      <label class="sr-only" id="chat-input-label" for="chat-input">Ask a question about the profile</label>
+      <input
+        class="chat-input"
+        id="chat-input"
+        type="text"
+        maxlength="400"
+        placeholder="Ask about skills, education, project..."
+      />
+      <button class="chat-send-btn" id="chat-send-btn" type="submit" aria-label="Send message">
+        <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 2L11 13" />
+          <path d="M22 2l-7 20-4-9-9-4 20-7z" />
+        </svg>
+      </button>
+    </form>
+
+    <p class="chat-disclaimer">
+      Answers are generated strictly from <code>data/profile.json</code>. Personal phone numbers are never shared.
+    </p>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>

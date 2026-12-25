@@ -1,0 +1,150 @@
+{
+  "name": "Zaynah Arif",
+  "headline": "Computer Science Student | Full-Stack Web Developer | AI Enthusiast",
+  "professionalSummary": "Computer Science student with hands-on experience building a full-stack MERN e-commerce demo. Familiar with developing React interfaces, building Node.js and Express APIs, and working with MongoDB. Also developing skills in AI-driven application development, including AI-assisted coding workflows and integrating AI capabilities into web applications.",
+  "location": "Multan, Pakistan",
+  "contact": {
+    "email": "zaynahaif65@gamil.com",
+    "phone": "+92 3084930126",
+    "linkedin": "linkedin.com/in/zaynah-arif-dev",
+    "github": "github.com/zaynaharif65-dev"
+  },
+  "education": [
+    {
+      "qualification": "BS Computer Science",
+      "institution": "University of Central Punjab (UCP)",
+      "status": "In progress",
+      "currentSemester": 3,
+      "cgpa": 3.91
+    },
+    {
+      "qualification": "Intermediate – Pre-Engineering",
+      "institution": "Punjab Group of Colleges (PGC)",
+      "completionYear": 2024,
+      "marks": "960/1200"
+    },
+    {
+      "qualification": "Matriculation",
+      "marks": "962/1100"
+    }
+  ],
+  "training": [
+    {
+      "name": "Web Development Course",
+      "duration": "6 months",
+      "status": "Completed"
+    },
+    {
+    "name": "Vibe Engineering",
+    "status": "Currently in progress",
+    "description": "Learning to develop AI-powered applications using AI-assisted coding tools and workflows, and exploring how to integrate AI capabilities and APIs into web applications."
+}
+  ],
+  "technicalSkills": {
+    "frontend": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React.js",
+      "Tailwind CSS"
+    ],
+    "backend": [
+      "Node.js",
+      "Express.js",
+      "REST API development"
+    ],
+    "database": [
+      "MongoDB"
+    ],
+    "toolsAndLibraries": [
+      "Axios",
+      "React Router"
+    ],
+    "additional": [
+      "Basic familiarity with Next.js",
+      "Stripe test-mode integration"
+    ]
+  },
+  "projects": [
+    {
+      "name": "MERN Stack E-commerce Website",
+      "type": "Full-stack web development demo",
+      "description": "A demonstration e-commerce application built with React, Tailwind CSS, Node.js, Express, and MongoDB. It includes product browsing, user and order-related backend routes, an admin-facing product workflow, and Stripe test-mode payment integration.",
+      "frontend": [
+        "React.js",
+        "Tailwind CSS",
+        "React Router",
+        "Axios"
+      ],
+      "backend": [
+        "Node.js",
+        "Express.js",
+        "REST APIs"
+      ],
+      "database": [
+        "MongoDB"
+      ],
+      "features": [
+        "Product listing and browsing",
+        "Backend routes for users, products, and orders",
+        "Product data management",
+        "Stripe test-mode payment flow"
+      ],
+      "projectStatus": "Demo project; not a production e-commerce service",
+      "images": [
+        {
+          "src": "public/project-img1.png",
+          "caption": "Home page & featured products"
+        },
+        {
+          "src": "public/project-img2.png",
+          "caption": "Login page"
+        },
+        {
+          "src": "public/project-img3.png",
+          "caption": "Product details & related products"
+        },
+        {
+          "src": "public/project-img4.png",
+          "caption": "Shopping cart"
+        },
+        {
+          "src": "public/project-img5.png",
+          "caption": "Checkout & order summary"
+        },
+        {
+          "src": "public/project-img6.png",
+          "caption": "Admin products list"
+        },
+        {
+          "src": "public/project-img7.png",
+          "caption": "Admin add product form"
+        }
+      ],
+      "liveUrl": null,
+      "repositoryUrl": null
+    }
+  ],
+  "careerGoal": "Seeking a web development internship to strengthen practical full-stack development skills.",
+  "strengths": [
+    "Willingness to learn",
+    "Problem-solving",
+    "Attention to detail",
+    "Independent learning"
+  ],
+  "interests": [
+    "Artificial Intelligence (AI)",
+    "AI-powered Application Development",
+    "Web Development",
+    "Full-Stack Development"
+],
+  "languages": [
+    "English",
+    "Urdu"
+  ],
+  "hobbies": [
+    "Reading",
+    "Exploring new technologies",
+    "Learning about AI and its applications"
+  ]
+}
