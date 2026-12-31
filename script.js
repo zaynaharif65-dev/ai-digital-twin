@@ -61,6 +61,8 @@
     layout: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>',
     creditCard: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>',
     shoppingBag: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>',
+    utensils: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>',
+    refresh: '<svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>',
     folderCode: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/><polyline points="10 13 8 15 10 17"/><polyline points="14 13 16 15 14 17"/></svg>',
     wrench: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>',
     sparkles: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z"/></svg>',
@@ -71,6 +73,7 @@
     target: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>',
     globe: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>',
     mail: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>',
+    phone: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>',
     shield: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>',
     linkedin: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>',
     github: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>',
@@ -149,6 +152,9 @@
 
   function getProjectIcon(project = {}) {
     const text = `${project.name || ''} ${project.type || ''}`.toLowerCase();
+    if (text.includes('food') || text.includes('restaurant') || text.includes('order')) {
+      return ICONS.utensils;
+    }
     if (text.includes('commerce') || text.includes('shop') || text.includes('store')) {
       return ICONS.shoppingBag;
     }
@@ -171,6 +177,7 @@
   function getStatusPillClass(status = '') {
     const lower = status.toLowerCase();
     if (lower.includes('complete')) return 'pill pill-success';
+    if (lower.includes('deployed')) return 'pill pill-cyan';
     if (lower.includes('progress')) return 'pill pill-cyan';
     if (lower.includes('demo')) return 'pill pill-warning';
     return 'pill pill-muted';
@@ -1019,11 +1026,156 @@
     });
   }
 
+  function createLivePreview(project, liveUrl, isModal = false) {
+    const shell = createEl('div', 'live-preview-shell');
+
+    // Browser chrome header
+    const bar = createEl('div', 'live-preview-bar');
+    const dots = createEl('div', 'mockup-dots');
+    dots.setAttribute('aria-hidden', 'true');
+    dots.appendChild(createEl('span'));
+    dots.appendChild(createEl('span'));
+    dots.appendChild(createEl('span'));
+    bar.appendChild(dots);
+
+    const urlDisplay = createEl('span', 'live-preview-url', liveUrl);
+    urlDisplay.title = liveUrl;
+    bar.appendChild(urlDisplay);
+
+    const actions = createEl('div', 'live-preview-actions');
+    const reloadBtn = createEl('button', 'live-preview-icon-btn');
+    reloadBtn.type = 'button';
+    reloadBtn.title = 'Reload live preview';
+    reloadBtn.setAttribute('aria-label', `Reload live preview of ${project.name}`);
+    reloadBtn.appendChild(createSvgNode(ICONS.refresh));
+
+    const openLink = createEl('a', 'live-preview-icon-btn');
+    openLink.href = liveUrl;
+    openLink.target = '_blank';
+    openLink.rel = 'noopener noreferrer';
+    openLink.title = 'Visit Live Website';
+    openLink.setAttribute('aria-label', `Visit live website for ${project.name} in a new tab`);
+    openLink.appendChild(createSvgNode(ICONS.external));
+
+    actions.appendChild(reloadBtn);
+    actions.appendChild(openLink);
+    bar.appendChild(actions);
+    shell.appendChild(bar);
+
+    // Stage containing iframe, loading state, and graceful fallback
+    const stage = createEl('div', `live-preview-stage${isModal ? ' is-modal' : ''}`);
+
+    const iframe = document.createElement('iframe');
+    iframe.className = 'live-preview-iframe';
+    iframe.src = liveUrl;
+    iframe.title = `Live preview of ${project.name}`;
+    iframe.loading = isModal ? 'eager' : 'lazy';
+    iframe.setAttribute('allow', 'fullscreen');
+    iframe.setAttribute('referrerpolicy', 'no-referrer-when-downgrade');
+    iframe.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox');
+
+    const loading = createEl('div', 'live-preview-loading');
+    loading.appendChild(createEl('div', 'live-preview-spinner'));
+    loading.appendChild(createEl('span', '', 'Loading live preview...'));
+
+    const fallback = createEl('div', 'live-preview-fallback');
+    fallback.hidden = true;
+    const fbIcon = createEl('div', 'live-preview-fallback-icon');
+    fbIcon.appendChild(createSvgNode(ICONS.globe));
+    fallback.appendChild(fbIcon);
+    fallback.appendChild(createEl('h4', '', 'Live Preview Unavailable'));
+    fallback.appendChild(
+      createEl(
+        'p',
+        '',
+        'Your browser or the destination host may be blocking embedded previews. Open the live website directly in a new tab.'
+      )
+    );
+    const fbLink = createEl('a', 'btn btn-primary btn-sm', 'Visit Live Website');
+    fbLink.href = liveUrl;
+    fbLink.target = '_blank';
+    fbLink.rel = 'noopener noreferrer';
+    fbLink.appendChild(createSvgNode(ICONS.external));
+    fallback.appendChild(fbLink);
+
+    let fallbackTimer = null;
+    let frameLoaded = false;
+
+    const showFallback = () => {
+      loading.hidden = true;
+      iframe.hidden = true;
+      fallback.hidden = false;
+    };
+
+    const showIframe = () => {
+      loading.hidden = true;
+      fallback.hidden = true;
+      iframe.hidden = false;
+    };
+
+    const startTimeoutCheck = () => {
+      if (fallbackTimer) clearTimeout(fallbackTimer);
+      frameLoaded = false;
+      loading.hidden = false;
+      fallback.hidden = true;
+      iframe.hidden = false;
+      fallbackTimer = setTimeout(() => {
+        if (!frameLoaded) {
+          loading.hidden = true;
+        }
+      }, 6500);
+    };
+
+    iframe.addEventListener('load', () => {
+      frameLoaded = true;
+      if (fallbackTimer) clearTimeout(fallbackTimer);
+      showIframe();
+    });
+
+    iframe.addEventListener('error', () => {
+      if (fallbackTimer) clearTimeout(fallbackTimer);
+      showFallback();
+    });
+
+    startTimeoutCheck();
+
+    reloadBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      startTimeoutCheck();
+      iframe.src = liveUrl;
+    });
+
+    stage.appendChild(iframe);
+    stage.appendChild(loading);
+    stage.appendChild(fallback);
+    shell.appendChild(stage);
+
+    // Helpful footer with manual fallback toggle
+    const footer = createEl('div', 'live-preview-footer');
+    footer.appendChild(createEl('span', '', 'Interactive preview • Scroll inside to explore'));
+    const toggleBtn = createEl('button', 'live-preview-fallback-toggle', 'Not loading?');
+    toggleBtn.type = 'button';
+    toggleBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (fallback.hidden) {
+        showFallback();
+        toggleBtn.textContent = 'Retry preview';
+      } else {
+        startTimeoutCheck();
+        iframe.src = liveUrl;
+        toggleBtn.textContent = 'Not loading?';
+      }
+    });
+    footer.appendChild(toggleBtn);
+    shell.appendChild(footer);
+
+    return shell;
+  }
+
   function renderProjects(profile) {
     const grid = $('#projects-grid');
     grid.innerHTML = '';
     const projects = Array.isArray(profile.projects) ? profile.projects : [];
-    grid.classList.toggle('has-multiple', projects.length > 1);
 
     if (!projects.length) {
       grid.appendChild(createEl('p', 'section-subtitle', 'No projects are currently listed in profile.json.'));
@@ -1031,23 +1183,31 @@
     }
 
     projects.forEach((project, idx) => {
-      const isFeatured = projects.length === 1 && idx === 0;
-      const card = createEl('article', `project-card reveal${isFeatured ? ' is-featured' : ''}`);
+      const projectImages = normalizeProjectImages(project);
+      const liveUrl = normalizeExternalUrl(project.liveUrl);
+      const repoUrl = normalizeExternalUrl(project.repositoryUrl);
+      const hasLivePreview = Boolean(liveUrl && projectImages.length === 0);
+      const isReversed = projects.length > 1 && idx % 2 === 1;
+
+      const cardClasses = ['project-card', 'reveal', 'is-featured'];
+      if (hasLivePreview) cardClasses.push('is-live-demo');
+      if (isReversed) cardClasses.push('is-reversed');
+      const card = createEl('article', cardClasses.join(' '));
 
       const preview = createEl('div', 'project-preview');
 
-      // Project emblem with dedicated icon
-      const projectImages = normalizeProjectImages(project);
+      // Project emblem with dedicated icon and short status pill
       const emblem = createEl('div', 'project-emblem');
-      const iconBadge = createEl('div', 'project-icon-badge');
+      const iconBadge = createEl('div', `project-icon-badge${hasLivePreview ? ' is-live' : ''}`);
       iconBadge.appendChild(createSvgNode(getProjectIcon(project)));
       emblem.appendChild(iconBadge);
       if (project.projectStatus) {
-        emblem.appendChild(createEl('span', getStatusPillClass(project.projectStatus), project.projectStatus.split(';')[0]));
+        const shortStatus = project.projectStatus.split(';')[0].trim();
+        emblem.appendChild(createEl('span', getStatusPillClass(project.projectStatus), shortStatus));
       }
       preview.appendChild(emblem);
 
-      // Main project thumbnail (uses first image) or fallback mockup window
+      // Preview area: screenshots thumbnail > live iframe preview > fallback architecture window
       if (projectImages.length > 0) {
         const thumbBtn = createEl('button', 'project-thumb-btn');
         thumbBtn.type = 'button';
@@ -1080,6 +1240,8 @@
           openProjectModal(project);
         });
         preview.appendChild(thumbBtn);
+      } else if (hasLivePreview) {
+        preview.appendChild(createLivePreview(project, liveUrl, false));
       } else {
         const win = createEl('div', 'mockup-window');
         const bar = createEl('div', 'mockup-bar');
@@ -1092,20 +1254,6 @@
         win.appendChild(bar);
 
         const mockupBody = createEl('div', 'mockup-body');
-        const tileRow = createEl('div', 'mockup-row');
-        const stackTiles = [
-          { label: 'Frontend', val: (project.frontend && project.frontend[0]) || 'UI' },
-          { label: 'Backend', val: (project.backend && project.backend[0]) || 'API' },
-          { label: 'Database', val: (project.database && project.database[0]) || 'DB' },
-        ];
-        stackTiles.forEach((t) => {
-          const tile = createEl('div', 'mockup-tile');
-          tile.appendChild(createEl('div', 'mockup-tile-label', t.label));
-          tile.appendChild(createEl('div', 'mockup-tile-val', t.val));
-          tileRow.appendChild(tile);
-        });
-        mockupBody.appendChild(tileRow);
-
         const lines = createEl('div', 'mockup-bar-lines');
         lines.appendChild(createEl('div', 'mockup-line accent'));
         lines.appendChild(createEl('div', 'mockup-line'));
@@ -1116,9 +1264,9 @@
         preview.appendChild(win);
       }
 
-      // Clicking anywhere on the card (except inner buttons/links) opens full details & gallery
+      // Clicking card body opens full details (ignores inner controls & live iframe shell)
       card.addEventListener('click', (e) => {
-        if (e.target.closest('button, a')) return;
+        if (e.target.closest('button, a, .live-preview-shell, iframe')) return;
         openProjectModal(project);
       });
 
@@ -1127,13 +1275,15 @@
         ...(project.backend || []),
         ...(project.database || []),
       ];
-      const previewTags = createEl('ul', 'tag-list');
-      combinedTech.forEach((tech) => {
-        previewTags.appendChild(createEl('li', 'tag tag-mono', tech));
-      });
-      preview.appendChild(previewTags);
+      if (combinedTech.length) {
+        const previewTags = createEl('ul', 'tag-list');
+        combinedTech.forEach((tech) => {
+          previewTags.appendChild(createEl('li', 'tag tag-mono', tech));
+        });
+        preview.appendChild(previewTags);
+      }
 
-      // Content side with short description & feature highlights
+      // Content side with title, status, description, features, and dynamic actions
       const body = createEl('div', 'project-body');
       const metaTop = createEl('div', 'project-meta-top');
       if (project.type) metaTop.appendChild(createEl('span', 'pill pill-accent', project.type));
@@ -1146,7 +1296,9 @@
       titleRow.appendChild(createEl('h3', 'project-title', project.name));
       body.appendChild(titleRow);
 
-      body.appendChild(createEl('p', 'project-desc', getShortDescription(project.description)));
+      if (project.description) {
+        body.appendChild(createEl('p', 'project-desc', getShortDescription(project.description)));
+      }
 
       if (Array.isArray(project.features) && project.features.length) {
         const featureWrap = createEl('div');
@@ -1165,36 +1317,36 @@
       detailsBtn.addEventListener('click', () => openProjectModal(project));
       actions.appendChild(detailsBtn);
 
-      const askBtn = createEl('button', 'btn btn-accent btn-sm');
+      if (liveUrl) {
+        const liveLink = createEl('a', 'btn btn-accent btn-sm');
+        liveLink.href = liveUrl;
+        liveLink.target = '_blank';
+        liveLink.rel = 'noopener noreferrer';
+        liveLink.appendChild(createSvgNode(ICONS.external));
+        liveLink.appendChild(document.createTextNode('Visit Live Website'));
+        actions.appendChild(liveLink);
+      }
+
+      if (repoUrl) {
+        const repoLink = createEl('a', 'btn btn-outline btn-sm');
+        repoLink.href = repoUrl;
+        repoLink.target = '_blank';
+        repoLink.rel = 'noopener noreferrer';
+        repoLink.appendChild(createSvgNode(ICONS.github));
+        repoLink.appendChild(document.createTextNode('GitHub Repository'));
+        actions.appendChild(repoLink);
+      }
+
+      const askBtn = createEl('button', 'btn btn-outline btn-sm');
       askBtn.type = 'button';
       askBtn.appendChild(createSvgNode(ICONS.messageCircle));
       askBtn.appendChild(document.createTextNode('Ask AI'));
       askBtn.addEventListener('click', () => openChatWithPrompt(`Tell me about the ${project.name} project.`));
       actions.appendChild(askBtn);
 
-      const liveUrl = normalizeExternalUrl(project.liveUrl);
-      if (liveUrl) {
-        const liveLink = createEl('a', 'btn btn-outline btn-sm', 'Live Demo');
-        liveLink.href = liveUrl;
-        liveLink.target = '_blank';
-        liveLink.rel = 'noopener noreferrer';
-        liveLink.appendChild(createSvgNode(ICONS.external));
-        actions.appendChild(liveLink);
-      }
-
-      const repoUrl = normalizeExternalUrl(project.repositoryUrl);
-      if (repoUrl) {
-        const repoLink = createEl('a', 'btn btn-outline btn-sm', 'Source Code');
-        repoLink.href = repoUrl;
-        repoLink.target = '_blank';
-        repoLink.rel = 'noopener noreferrer';
-        repoLink.appendChild(createSvgNode(ICONS.external));
-        actions.appendChild(repoLink);
-      }
-
       body.appendChild(actions);
 
-      if (!project.liveUrl && !project.repositoryUrl) {
+      if (!liveUrl && !repoUrl) {
         body.appendChild(createEl('p', 'project-note', 'Live demo and repository links are not yet provided in profile.json.'));
       }
 
@@ -1299,7 +1451,6 @@
     list.innerHTML = '';
 
     const primaryEdu = Array.isArray(profile.education) ? profile.education[0] : null;
-    const project = Array.isArray(profile.projects) ? profile.projects[0] : null;
     const activeTraining = Array.isArray(profile.training)
       ? profile.training.find((t) => (t.status || '').toLowerCase().includes('progress'))
       : null;
@@ -1325,9 +1476,11 @@
           .join('\n'),
       },
       {
-        q: project ? `Is the ${project.name} a live production website?` : 'Are the projects production services?',
-        a: project
-          ? `No — its status is listed as: "${project.projectStatus}". ${project.description}`
+        q: 'What projects are featured and what is their status?',
+        a: Array.isArray(profile.projects) && profile.projects.length
+          ? profile.projects
+              .map((p) => `• ${p.name} — ${p.projectStatus || p.type || 'Listed project'}`)
+              .join('\n')
           : 'See the Projects section for the status of each project.',
       },
       {
@@ -1341,12 +1494,12 @@
           : 'Check the Experience & Training section for current courses.',
       },
       {
-        q: 'How can I get in touch professionally?',
+        q: 'How can I get in touch?',
         a: [
           contact.email ? `Email: ${contact.email}` : null,
+          contact.phone ? `Phone: ${contact.phone}` : null,
           normalizeExternalUrl(contact.linkedin) ? `LinkedIn: ${normalizeExternalUrl(contact.linkedin)}` : null,
           normalizeExternalUrl(contact.github) ? `GitHub: ${normalizeExternalUrl(contact.github)}` : null,
-          'Note: Personal phone numbers and home addresses are intentionally omitted for privacy.',
         ].filter(Boolean).join('\n'),
       },
     ];
@@ -1427,6 +1580,10 @@
     if (contact.email) {
       appendItem(ICONS.mail, 'Email', contact.email, `mailto:${contact.email}`);
     }
+    if (contact.phone) {
+      const sanitizedTel = String(contact.phone).replace(/[^\d+]/g, '');
+      appendItem(ICONS.phone, 'Phone', contact.phone, `tel:${sanitizedTel}`);
+    }
     const linkedinUrl = normalizeExternalUrl(contact.linkedin);
     if (linkedinUrl) {
       appendItem(ICONS.linkedin, 'LinkedIn', contact.linkedin, linkedinUrl);
@@ -1437,14 +1594,6 @@
     }
 
     info.appendChild(list);
-
-    // Privacy notice confirming personal phone & home address are intentionally omitted
-    const privacy = createEl('div', 'contact-privacy-note');
-    privacy.appendChild(createSvgNode(ICONS.shield));
-    privacy.appendChild(
-      createEl('span', '', 'Personal contact numbers and home addresses are intentionally omitted for privacy.')
-    );
-    info.appendChild(privacy);
 
     const mailtoBtn = $('#mailto-draft-btn');
     const formNote = $('#contact-form-note');
@@ -1579,6 +1728,16 @@
       );
 
       body.appendChild(galleryWrap);
+    } else {
+      const modalPreviewUrl = normalizeExternalUrl(project.liveUrl);
+      if (modalPreviewUrl) {
+        const previewWrap = createEl('div', 'gallery-wrapper');
+        const pHeader = createEl('div', 'gallery-header');
+        pHeader.appendChild(createEl('h4', 'modal-section-title', 'Live Website Preview'));
+        previewWrap.appendChild(pHeader);
+        previewWrap.appendChild(createLivePreview(project, modalPreviewUrl, true));
+        body.appendChild(previewWrap);
+      }
     }
 
     body.appendChild(createEl('p', '', project.description));
@@ -1624,19 +1783,23 @@
 
     const modalLiveUrl = normalizeExternalUrl(project.liveUrl);
     if (modalLiveUrl) {
-      const live = createEl('a', 'btn btn-primary btn-sm', 'Live Demo');
+      const live = createEl('a', 'btn btn-primary btn-sm');
       live.href = modalLiveUrl;
       live.target = '_blank';
       live.rel = 'noopener noreferrer';
+      live.appendChild(createSvgNode(ICONS.external));
+      live.appendChild(document.createTextNode('Visit Live Website'));
       footer.appendChild(live);
     }
 
     const modalRepoUrl = normalizeExternalUrl(project.repositoryUrl);
     if (modalRepoUrl) {
-      const repo = createEl('a', 'btn btn-outline btn-sm', 'Source Code');
+      const repo = createEl('a', 'btn btn-outline btn-sm');
       repo.href = modalRepoUrl;
       repo.target = '_blank';
       repo.rel = 'noopener noreferrer';
+      repo.appendChild(createSvgNode(ICONS.github));
+      repo.appendChild(document.createTextNode('GitHub Repository'));
       footer.appendChild(repo);
     }
 
@@ -1833,16 +1996,16 @@
         })
         .join('\n\n');
 
-    // Privacy-safe contact formatter (never shares personal phone or home address)
+    // Dynamic contact formatter directly from profile.json
     const formatContact = () => {
       const lines = [];
-      if (profile.location) lines.push(`Region: ${profile.location}`);
+      if (profile.location) lines.push(`Location: ${profile.location}`);
       if (contact.email) lines.push(`• Email: ${contact.email}`);
+      if (contact.phone) lines.push(`• Phone: ${contact.phone}`);
       const linkedinUrl = normalizeExternalUrl(contact.linkedin);
       if (linkedinUrl) lines.push(`• LinkedIn: ${linkedinUrl}`);
       const githubUrl = normalizeExternalUrl(contact.github);
       if (githubUrl) lines.push(`• GitHub: ${githubUrl}`);
-      lines.push('Note: Personal phone numbers and home addresses are intentionally omitted for privacy.');
       return lines.join('\n');
     };
 
@@ -1851,7 +2014,7 @@
         id: 'greeting',
         keywords: ['hi', 'hello', 'hey', 'salam', 'assalam', 'greetings', 'good morning', 'good evening'],
         answer: () =>
-          `Hello! I'm the portfolio AI assistant for ${profile.name}. I answer strictly from data/profile.json.\n\nYou can ask about education, training, skills, the MERN e-commerce project, career goal, strengths, hobbies, languages, or public contact links.`,
+          `Hello! I'm the portfolio AI assistant for ${profile.name}. I answer strictly from data/profile.json.\n\nYou can ask about education, training, skills, projects, career goal, strengths, hobbies, languages, or contact details.`,
       },
       {
         id: 'overview',
@@ -1888,7 +2051,7 @@
       },
       {
         id: 'projects',
-        keywords: ['project', 'projects', 'portfolio', 'ecommerce', 'e-commerce', 'website', 'demo', 'built', 'features', 'github repo', 'live link', 'live url', 'repository', 'payment'],
+        keywords: ['project', 'projects', 'portfolio', 'ecommerce', 'e-commerce', 'food', 'ordering', 'restaurant', 'website', 'demo', 'built', 'features', 'github repo', 'live link', 'live url', 'repository', 'payment'],
         answer: () =>
           projects.length
             ? `Projects listed in profile.json:\n${formatProjects()}`
@@ -1949,15 +2112,9 @@
         answer: () => `General region listed in profile.json: ${profile.location || 'Not provided.'} (Home address is not publicly listed.)`,
       },
       {
-        id: 'privacy',
-        keywords: ['phone', 'mobile', 'number', 'call', 'whatsapp', 'home address', 'street address', 'house', 'address'],
-        answer: () =>
-          `For privacy, personal phone numbers and home addresses are not displayed or shared publicly on this portfolio.\n\nYou can reach out through the public contact channels:\n${formatContact()}`,
-      },
-      {
         id: 'contact',
-        keywords: ['contact', 'email', 'mail', 'linkedin', 'github', 'reach', 'social'],
-        answer: () => `Public contact information:\n${formatContact()}`,
+        keywords: ['contact', 'email', 'mail', 'phone', 'mobile', 'number', 'call', 'linkedin', 'github', 'reach', 'social'],
+        answer: () => `Contact information from profile.json:\n${formatContact()}`,
       },
     ];
   }
@@ -1983,7 +2140,7 @@
     }
 
     if (!matches.length) {
-      return `I don't have that information in data/profile.json, and I never invent personal details.\n\nTry asking about:\n• Overview / About\n• Skills (Frontend, Backend, Database)\n• Education & Training\n• MERN Stack E-commerce Project\n• Career Goal, Strengths, Hobbies, or Public Contact`;
+      return `I don't have that information in data/profile.json, and I never invent personal details.\n\nTry asking about:\n• Overview / About\n• Skills (Frontend, Backend, Database)\n• Education & Training\n• Projects\n• Career Goal, Strengths, Hobbies, or Contact Details`;
     }
 
     matches.sort((a, b) => b.score - a.score);
@@ -1996,7 +2153,6 @@
       if (idx === 1 && m.score >= 2 && m.score >= topScore - 1) {
         const pair = [pool[0].entry.id, m.entry.id];
         if (pair.includes('skills') && (pair.includes('frontend') || pair.includes('backend'))) return false;
-        if (pair.includes('privacy') && pair.includes('contact')) return false;
         return true;
       }
       return false;
@@ -2048,7 +2204,7 @@
       'Skills',
       'Education',
       'Training',
-      profile.projects && profile.projects[0] ? 'E-commerce Project' : 'Projects',
+      'Projects',
       'Career Goal',
       'Strengths',
       ...(Array.isArray(profile.hobbies) && profile.hobbies.length ? ['Hobbies'] : []),

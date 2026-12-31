@@ -6,8 +6,8 @@
   "contact": {
     "email": "zaynahaif65@gamil.com",
     "phone": "+92 3084930126",
-    "linkedin": "linkedin.com/in/zaynah-arif-dev",
-    "github": "github.com/zaynaharif65-dev"
+    "linkedin": "https://linkedin.com/in/zaynah-arif-dev",
+    "github": "https://github.com/zaynaharif65-dev"
   },
   "education": [
     {
@@ -35,10 +35,10 @@
       "status": "Completed"
     },
     {
-    "name": "Vibe Engineering",
-    "status": "Currently in progress",
-    "description": "Learning to develop AI-powered applications using AI-assisted coding tools and workflows, and exploring how to integrate AI capabilities and APIs into web applications."
-}
+      "name": "Vibe Engineering",
+      "status": "Currently in progress",
+      "description": "Learning to develop AI-powered applications using AI-assisted coding tools and workflows, and exploring how to integrate AI capabilities and APIs into web applications."
+    }
   ],
   "technicalSkills": {
     "frontend": [
@@ -123,6 +123,22 @@
       ],
       "liveUrl": null,
       "repositoryUrl": null
+    },
+    {
+      "name": "FOoD – Food Ordering Web Application",
+      "type": "Full-stack-style web application demo",
+      "description": "A food-ordering web application where users can explore restaurants, browse menus, search dishes, add items to a cart, and place orders with Cash on Delivery. The deployed interface also presents account, delivery-profile, and order-tracking sections.",
+      "features": [
+        "Restaurant browsing and category filters",
+        "Dish search and menu browsing",
+        "Shopping cart with quantity and total calculations",
+        "Cash on Delivery ordering flow",
+        "Account and delivery-profile sections",
+        "Order-tracking interface"
+      ],
+      "projectStatus": "Deployed demo; backend and end-to-end functionality should be verified before describing as production-ready.",
+      "liveUrl": "https://food-three-ruby.vercel.app/",
+      "repositoryUrl": null
     }
   ],
   "careerGoal": "Seeking a web development internship to strengthen practical full-stack development skills.",
@@ -137,7 +153,7 @@
     "AI-powered Application Development",
     "Web Development",
     "Full-Stack Development"
-],
+  ],
   "languages": [
     "English",
     "Urdu"
